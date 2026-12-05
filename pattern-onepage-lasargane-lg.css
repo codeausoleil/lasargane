@@ -1,0 +1,23 @@
+
+/******/
+/* LG */
+/******/
+
+#map-google {
+  height: 600px;
+}
+
+.img-box {
+  height: 300px;
+}
+.img-box.img-4 {
+  height: 600px;
+}
+.img-box#cafe {
+  background-position-y: 80%;
+}
+
+.container-fluid.padding-lg-6 {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
